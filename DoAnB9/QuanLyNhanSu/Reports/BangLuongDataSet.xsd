@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="BangLuongDataSet" targetNamespace="http://tempuri.org/BangLuongDataSet.xsd" xmlns:mstns="http://tempuri.org/BangLuongDataSet.xsd" xmlns="http://tempuri.org/BangLuongDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="BangLuongDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="BangLuongDataSet" msprop:Generator_DataSetName="BangLuongDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="BieuDoBangLuong" msprop:Generator_RowEvHandlerName="BieuDoBangLuongRowChangeEventHandler" msprop:Generator_RowDeletedName="BieuDoBangLuongRowDeleted" msprop:Generator_RowDeletingName="BieuDoBangLuongRowDeleting" msprop:Generator_RowEvArgName="BieuDoBangLuongRowChangeEvent" msprop:Generator_TablePropName="BieuDoBangLuong" msprop:Generator_RowChangedName="BieuDoBangLuongRowChanged" msprop:Generator_RowChangingName="BieuDoBangLuongRowChanging" msprop:Generator_TableClassName="BieuDoBangLuongDataTable" msprop:Generator_RowClassName="BieuDoBangLuongRow" msprop:Generator_TableVarName="tableBieuDoBangLuong" msprop:Generator_UserTableName="BieuDoBangLuong">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_UserColumnName="Id" type="xs:int" minOccurs="0" />
+              <xs:element name="TongLuong" msprop:Generator_ColumnPropNameInRow="TongLuong" msprop:Generator_ColumnPropNameInTable="TongLuongColumn" msprop:Generator_ColumnVarNameInTable="columnTongLuong" msprop:Generator_UserColumnName="TongLuong" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ThangNam" msprop:Generator_ColumnPropNameInRow="ThangNam" msprop:Generator_ColumnPropNameInTable="ThangNamColumn" msprop:Generator_ColumnVarNameInTable="columnThangNam" msprop:Generator_UserColumnName="ThangNam" type="xs:dateTime" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
